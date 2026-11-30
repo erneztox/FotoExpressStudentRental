@@ -1,0 +1,23 @@
+# Archivos generados de compilación
+bin/
+*.class
+
+# Archivos temporales y de respaldo
+*.log
+*.ctxt
+*.tmp
+*.bak
+*.swp
+*~
+
+# Metadatos del IDE Eclipse (manteniendo .project y .classpath del repositorio)
+.metadata/
+.recommenders/
+*.launch
+
+# Metadatos de otros IDEs comunes
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
